@@ -250,24 +250,24 @@
     "links": {
       "image": "https://raw.githubusercontent.com/HerrSchtevie/Scrolls-of-Schtevie/refs/heads/main/assets/VOV%20Wallpaper.webp",
       "readme": "https://www.themoddingbordello.com/modlists/vov/readme",
-      "download": "https://authored-files.wabbajack.org/Visions of Vaermina.wabbajack_104093e5-7fe1-4366-b85c-51819eb86014",
+      "download": "https://authored-files.wabbajack.org/Visions of Vaermina.wabbajack_5bae4672-a2c6-4b8e-8fa0-1310decebc38",
       "machineURL": "VisionsOfVaermina",
       "discordURL": "https://discord.gg/themoddingbordello",
       "websiteURL": "https://www.themoddingbordello.com",
       "nexusCollection": null
     },
     "download_metadata": {
-      "Hash": "kzqeGYZimrY=",
-      "Size": 537512729,
+      "Hash": "2is8sEZwP7c=",
+      "Size": 553557821,
       "NumberOfArchives": 2126,
-      "SizeOfArchives": 178072391166,
-      "NumberOfInstalledFiles": 345166,
-      "SizeOfInstalledFiles": 278128871970,
-      "TotalSize": 456201263136
+      "SizeOfArchives": 178062895739,
+      "NumberOfInstalledFiles": 345176,
+      "SizeOfInstalledFiles": 278153614427,
+      "TotalSize": 456216510166
     },
-    "version": "3.2.0",
+    "version": "3.2.1",
     "dateCreated": "1970-01-01T00:00:00Z",
-    "dateUpdated": "2026-12-07T00:18:25.4108632Z",
+    "dateUpdated": "2026-12-07T02:26:22.7347158Z",
     "repositoryName": "Scrolls_of_Schtevie"
   }
 ]
