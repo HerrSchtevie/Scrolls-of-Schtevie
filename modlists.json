@@ -163,24 +163,24 @@
     "links": {
       "image": "https://raw.githubusercontent.com/HerrSchtevie/Scrolls-of-Schtevie/refs/heads/main/assets/MOM%20Wallpaper.webp",
       "readme": "https://www.themoddingbordello.com/modlists/mom/readme",
-      "download": "https://authored-files.wabbajack.org/Mantras of Mara.wabbajack_5af679e8-d82c-4438-90e8-931ff42ade02",
+      "download": "https://authored-files.wabbajack.org/Mantras of Mara.wabbajack_7d20d243-0ba2-4267-9ea2-fcb7e1cf4777",
       "machineURL": "MantrasOfMara",
       "discordURL": "https://discord.gg/themoddingbordello",
       "websiteURL": "https://www.themoddingbordello.com",
       "nexusCollection": null
     },
     "download_metadata": {
-      "Hash": "EET3RdTj4dg=",
-      "Size": 1433444541,
+      "Hash": "1wucHbeeKmU=",
+      "Size": 1433443668,
       "NumberOfArchives": 3764,
       "SizeOfArchives": 318394146193,
-      "NumberOfInstalledFiles": 666477,
-      "SizeOfInstalledFiles": 655954880199,
-      "TotalSize": 974349026392
+      "NumberOfInstalledFiles": 666478,
+      "SizeOfInstalledFiles": 655954879685,
+      "TotalSize": 974349025878
     },
-    "version": "4.2.1",
+    "version": "4.2.2",
     "dateCreated": "1970-01-01T00:00:00Z",
-    "dateUpdated": "2026-12-07T02:14:53.148372Z",
+    "dateUpdated": "2026-12-07T18:46:21.5239218Z",
     "repositoryName": "Scrolls_of_Schtevie"
   },
   {
