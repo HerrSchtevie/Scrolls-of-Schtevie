@@ -26,24 +26,24 @@
     "links": {
       "image": "https://raw.githubusercontent.com/HerrSchtevie/Scrolls-of-Schtevie/refs/heads/main/assets/JOJ%20Wallpaper.webp",
       "readme": "https://www.themoddingbordello.com/modlists/joj/readme",
-      "download": "https://authored-files.wabbajack.org/Journals of Jyggalag.wabbajack_c61df991-59ca-481a-ac60-3ebe5576c0f0",
+      "download": "https://authored-files.wabbajack.org/Journals of Jyggalag.wabbajack_acb1ef67-cc9c-46c5-a292-47de9534a3bb",
       "machineURL": "JournalsOfJyggalag",
       "discordURL": "https://discord.gg/themoddingbordello",
       "websiteURL": "https://www.themoddingbordello.com",
       "nexusCollection": null
     },
     "download_metadata": {
-      "Hash": "iryIbjRAo2w=",
-      "Size": 1781159938,
+      "Hash": "eaylVnaXcv8=",
+      "Size": 1781161125,
       "NumberOfArchives": 3726,
       "SizeOfArchives": 315294020062,
       "NumberOfInstalledFiles": 685488,
-      "SizeOfInstalledFiles": 620424466661,
-      "TotalSize": 935718486723
+      "SizeOfInstalledFiles": 620424466392,
+      "TotalSize": 935718486454
     },
-    "version": "8.3.1",
+    "version": "8.3.2",
     "dateCreated": "1970-01-01T00:00:00Z",
-    "dateUpdated": "2026-12-07T01:52:44.7224913Z",
+    "dateUpdated": "2026-12-07T18:22:02.7255047Z",
     "repositoryName": "Scrolls_of_Schtevie"
   },
   {
