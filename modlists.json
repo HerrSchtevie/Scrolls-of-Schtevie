@@ -208,24 +208,24 @@
     "links": {
       "image": "https://raw.githubusercontent.com/HerrSchtevie/Scrolls-of-Schtevie/refs/heads/main/assets/DOD%20Wallpaper.webp",
       "readme": "https://www.themoddingbordello.com/modlists/dod/readme",
-      "download": "https://authored-files.wabbajack.org/Diaries of Dibella.wabbajack_e96572ca-1053-479e-ad74-5120ce447dcc",
+      "download": "https://authored-files.wabbajack.org/Diaries of Dibella.wabbajack_2bdb7d64-d601-4644-b992-28a41a1aa83d",
       "machineURL": "DiariesOfDibella",
       "discordURL": "https://discord.gg/themoddingbordello",
       "websiteURL": "https://www.themoddingbordello.com",
       "nexusCollection": null
     },
     "download_metadata": {
-      "Hash": "BeAMN6IUza4=",
-      "Size": 1436605446,
+      "Hash": "m6ySs1PjM/g=",
+      "Size": 1436605966,
       "NumberOfArchives": 3772,
       "SizeOfArchives": 319838643529,
       "NumberOfInstalledFiles": 665600,
-      "SizeOfInstalledFiles": 654863028481,
-      "TotalSize": 974701672010
+      "SizeOfInstalledFiles": 654863028017,
+      "TotalSize": 974701671546
     },
-    "version": "3.2.1",
+    "version": "3.2.2",
     "dateCreated": "1970-01-01T00:00:00Z",
-    "dateUpdated": "2026-12-07T02:23:34.2344325Z",
+    "dateUpdated": "2026-12-07T18:54:26.0939264Z",
     "repositoryName": "Scrolls_of_Schtevie"
   },
   {
