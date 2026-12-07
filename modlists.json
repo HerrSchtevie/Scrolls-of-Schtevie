@@ -118,24 +118,24 @@
     "links": {
       "image": "https://raw.githubusercontent.com/HerrSchtevie/Scrolls-of-Schtevie/refs/heads/main/assets/HOH%20Wallpaper.webp",
       "readme": "https://www.themoddingbordello.com/modlists/hoh/readme",
-      "download": "https://authored-files.wabbajack.org/Hymns of Hircine.wabbajack_f2cd1aac-7663-4ea4-b82d-5142c15e6e49",
+      "download": "https://authored-files.wabbajack.org/Hymns of Hircine.wabbajack_5f1b78b1-5a67-44a5-85ae-177fe2e4d567",
       "machineURL": "HymnsOfHircine",
       "discordURL": "https://discord.gg/themoddingbordello",
       "websiteURL": "https://www.themoddingbordello.com",
       "nexusCollection": null
     },
     "download_metadata": {
-      "Hash": "Y2Q9vy3zcKk=",
-      "Size": 1521039111,
+      "Hash": "G68snjAECJg=",
+      "Size": 1521039304,
       "NumberOfArchives": 3738,
       "SizeOfArchives": 315145081582,
       "NumberOfInstalledFiles": 687508,
-      "SizeOfInstalledFiles": 615771639178,
-      "TotalSize": 930916720760
+      "SizeOfInstalledFiles": 615771639064,
+      "TotalSize": 930916720646
     },
-    "version": "5.2.1",
+    "version": "5.2.2",
     "dateCreated": "1970-01-01T00:00:00Z",
-    "dateUpdated": "2026-12-07T02:07:00.6983083Z",
+    "dateUpdated": "2026-12-07T18:38:59.9277633Z",
     "repositoryName": "Scrolls_of_Schtevie"
   },
   {
