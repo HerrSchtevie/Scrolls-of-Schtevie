@@ -72,24 +72,24 @@
     "links": {
       "image": "https://raw.githubusercontent.com/HerrSchtevie/Scrolls-of-Schtevie/refs/heads/main/assets/TOT%20Wallpaper.webp",
       "readme": "https://www.themoddingbordello.com/modlists/tot/readme",
-      "download": "https://authored-files.wabbajack.org/Tomes of Talos.wabbajack_cf3ce40d-28c5-4916-b789-ef965c04a904",
+      "download": "https://authored-files.wabbajack.org/Tomes of Talos.wabbajack_fb5ca96e-9f52-4b9d-b4bb-d5a544cce813",
       "machineURL": "TomesOfTalos",
       "discordURL": "https://discord.gg/themoddingbordello",
       "websiteURL": "https://www.themoddingbordello.com",
       "nexusCollection": null
     },
     "download_metadata": {
-      "Hash": "X/KeldrEaJI=",
-      "Size": 901492476,
+      "Hash": "Moo0Ln4TsWQ=",
+      "Size": 903188121,
       "NumberOfArchives": 3307,
-      "SizeOfArchives": 257585441298,
-      "NumberOfInstalledFiles": 539703,
-      "SizeOfInstalledFiles": 458305519075,
-      "TotalSize": 715890960373
+      "SizeOfArchives": 257586965451,
+      "NumberOfInstalledFiles": 539709,
+      "SizeOfInstalledFiles": 458312865998,
+      "TotalSize": 715899831449
     },
-    "version": "6.2.2",
+    "version": "6.2.3",
     "dateCreated": "1970-01-01T00:00:00Z",
-    "dateUpdated": "2026-12-07T18:28:55.6873203Z",
+    "dateUpdated": "2026-12-11T17:25:59.5080723Z",
     "repositoryName": "Scrolls_of_Schtevie"
   },
   {
